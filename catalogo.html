@@ -7,17 +7,17 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;900&family=Permanent+Marker&display=swap" rel="stylesheet">
 
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
 
-  <header class="sticky-top">
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <header class="sticky-top header-gym">
+    <nav class="navbar navbar-expand-lg navbar-dark">
       <div class="container">
-        <a class="navbar-brand brand-logo" href="index.html">Gym Roca Piedra</a>
+        <a class="navbar-brand brand-logo" href="index.html">GYM ROCA <span class="caligrafia-acento">Piedra</span></a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú de navegación">
           <span class="navbar-toggler-icon"></span>
         </button>
@@ -33,77 +33,91 @@
     </nav>
   </header>
 
-  <main class="py-5 seccion-clara">
+  <main class="py-5 seccion-oscura">
     <div class="container">
       <div class="text-center mb-5">
-        <h1>Clases y servicios</h1>
-        <p>Elige la actividad que mejor se ajuste a tu objetivo.</p>
+        <span class="etiqueta-fuego mb-2">ENTRENAMIENTO A TU MEDIDA</span>
+        <h1 class="titulo-black">CLASES Y <span class="caligrafia-acento">Servicios</span></h1>
+        <p class="texto-secundario">Elige la actividad que mejor se ajuste a tu objetivo.</p>
       </div>
 
       <div class="row g-4">
 
         <div class="col-12 col-md-6 col-lg-4">
           <article class="card h-100 tarjeta-gym">
-            <img src="stile/img/crossfit.jpg" class="card-img-top" alt="Grupo realizando un circuito de crossfit con pesas y cuerdas">
-            <div class="card-body">
+            <div class="img-zoom-wrap">
+              <img src="img/crossfit.jpg" class="card-img-top" alt="Grupo realizando un circuito de crossfit con pesas y cuerdas">
+            </div>
+            <div class="card-body d-flex flex-column">
               <h2 class="card-title h5">Crossfit</h2>
               <p class="card-text">Circuitos de alta intensidad para ganar fuerza y resistencia.</p>
-              <p class="precio mb-0">RD$ 800 / mes</p>
+              <p class="precio mt-auto mb-0">RD$ 800 / mes</p>
             </div>
           </article>
         </div>
 
         <div class="col-12 col-md-6 col-lg-4">
           <article class="card h-100 tarjeta-gym">
-            <img src="stile/img/spinning.jpg" class="card-img-top" alt="Clase de spinning con bicicletas estáticas en fila">
-            <div class="card-body">
+            <div class="img-zoom-wrap">
+              <img src="img/spinning.jpg" class="card-img-top" alt="Clase de spinning con bicicletas estáticas en fila">
+            </div>
+            <div class="card-body d-flex flex-column">
               <h2 class="card-title h5">Spinning</h2>
               <p class="card-text">Clase de ciclismo con música para quemar calorías y mejorar tu cardio.</p>
-              <p class="precio mb-0">RD$ 700 / mes</p>
+              <p class="precio mt-auto mb-0">RD$ 700 / mes</p>
             </div>
           </article>
         </div>
 
         <div class="col-12 col-md-6 col-lg-4">
           <article class="card h-100 tarjeta-gym">
-            <img src="stile/img/yoga.jpg" class="card-img-top" alt="Personas haciendo yoga sobre colchonetas en un salón amplio">
-            <div class="card-body">
+            <div class="img-zoom-wrap">
+              <img src="img/yoga.jpg" class="card-img-top" alt="Personas haciendo yoga sobre colchonetas en un salón amplio">
+            </div>
+            <div class="card-body d-flex flex-column">
               <h2 class="card-title h5">Yoga</h2>
               <p class="card-text">Movilidad, respiración y equilibrio para recuperar y relajar el cuerpo.</p>
-              <p class="precio mb-0">RD$ 600 / mes</p>
+              <p class="precio mt-auto mb-0">RD$ 600 / mes</p>
             </div>
           </article>
         </div>
 
         <div class="col-12 col-md-6 col-lg-4">
           <article class="card h-100 tarjeta-gym">
-            <img src="stile/img/boxeo.jpg" class="card-img-top" alt="Entrenamiento de boxeo con guantes y saco de golpeo">
-            <div class="card-body">
+            <div class="img-zoom-wrap">
+              <img src="img/boxeo.jpg" class="card-img-top" alt="Entrenamiento de boxeo con guantes y saco de golpeo">
+            </div>
+            <div class="card-body d-flex flex-column">
               <h2 class="card-title h5">Boxeo fitness</h2>
               <p class="card-text">Técnica de golpeo y acondicionamiento, sin necesidad de combatir.</p>
-              <p class="precio mb-0">RD$ 800 / mes</p>
+              <p class="precio mt-auto mb-0">RD$ 800 / mes</p>
             </div>
           </article>
         </div>
 
         <div class="col-12 col-md-6 col-lg-4">
           <article class="card h-100 tarjeta-gym">
-            <img src="stile/img/entrenador.jpg" class="card-img-top" alt="Entrenador personal guiando a un cliente en una rutina de pesas">
-            <div class="card-body">
+            <span class="badge-nuevo">Pro</span>
+            <div class="img-zoom-wrap">
+              <img src="img/entrenador.jpg" class="card-img-top" alt="Entrenador personal guiando a un cliente en una rutina de pesas">
+            </div>
+            <div class="card-body d-flex flex-column">
               <h2 class="card-title h5">Entrenador personal</h2>
               <p class="card-text">Rutina hecha a tu medida con seguimiento semanal de tu progreso.</p>
-              <p class="precio mb-0">RD$ 1,500 / mes</p>
+              <p class="precio mt-auto mb-0">RD$ 1,500 / mes</p>
             </div>
           </article>
         </div>
 
         <div class="col-12 col-md-6 col-lg-4">
           <article class="card h-100 tarjeta-gym">
-            <img src="stile/img/funcional.jpg" class="card-img-top" alt="Clase de entrenamiento funcional con balones medicinales y pesas rusas">
-            <div class="card-body">
+            <div class="img-zoom-wrap">
+              <img src="img/funcional.jpg" class="card-img-top" alt="Clase de entrenamiento funcional con balones medicinales y pesas rusas">
+            </div>
+            <div class="card-body d-flex flex-column">
               <h2 class="card-title h5">Funcional</h2>
               <p class="card-text">Ejercicios de cuerpo completo para mejorar postura, fuerza y coordinación.</p>
-              <p class="precio mb-0">RD$ 700 / mes</p>
+              <p class="precio mt-auto mb-0">RD$ 700 / mes</p>
             </div>
           </article>
         </div>
