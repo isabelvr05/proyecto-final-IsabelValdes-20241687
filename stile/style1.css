@@ -1,0 +1,92 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  color: #222222;
+  background-color: #ffffff;
+  margin: 0;
+}
+
+h1, h2, h3, .brand-logo {
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* Menú */
+.brand-logo {
+  color: #ff6b00;
+  font-weight: 800;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ff6b00;
+}
+
+/* Hero */
+#hero {
+  background-color: #222222;
+  color: #ffffff;
+}
+
+.seccion-clara {
+  background-color: #f2f2f2;
+}
+
+/* Botones */
+.btn-naranja {
+  background-color: #ff6b00;
+  color: #ffffff;
+  border: 2px solid #ff6b00;
+  font-weight: 600;
+}
+
+.aside-gym {
+  background-color: #f2f2f2;
+  border-left: 4px solid #ff6b00;
+  border-radius: 8px;
+}
+
+.tabla-planes thead th {
+  background-color: #222222;
+  color: #ffffff;
+}
+
+.tabla-planes tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+
+.precio {
+  color: #ff6b00;
+  font-weight: 700;
+}
+
+address a,
+.redes a {
+  color: #ff6b00;
+  text-decoration: none;
+}
+
+address a:hover,
+.redes a:hover {
+  text-decoration: underline;
+}
+
+
+.aside-gym {
+  background-color: #f2f2f2;
+  border-left: 4px solid #ff6b00;
+  border-radius: 8px;
+}
+
+.tabla-planes thead th {
+  background-color: #222222;
+  color: #ffffff;
+}
+
+.tabla-planes tbody tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
